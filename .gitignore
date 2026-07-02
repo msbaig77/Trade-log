@@ -1,0 +1,25 @@
+# Build output
+/build/
+/bin/
+/dist/
+
+# NetBeans
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+.netbeans_automatic_build
+.netbeans_update_resources
+
+# Compiled class files
+*.class
+
+# Local database credentials — never commit real values
+config/db.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
